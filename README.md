@@ -134,9 +134,7 @@ Wireshark displayed ICMP Echo Request and Echo Reply packets.
 
 Applied the Wireshark display filter:
 
-```text
-arp
-```
+`arp`
 
 Observed normal ARP request and reply traffic between the laboratory machines.
 
